@@ -6,23 +6,32 @@
     <title>PRODUCTO,DIVISIÓN Y RESTA DE DOS NÚMEROS</title>
 </head>
 <body>
-    <button onclick="operaciones()">Calcular</button>
+    <h1>Operaciones con JS</h1>
+    <button onclick="operaNumeros()">Operar números</button>
 
 <script>
-function operaciones() {
-    let num1 = Number(prompt("Introduce el primer número"));
-    let num2 = Number(prompt("Introduce el segundo número"));
+    function operaNumeros() {
+        let a=prompt("Dime un número");
+        if (isNaN(a)) {
+            alert("Por favor, ingresa un número válido.");
+            return;
+        }
+        let b=prompt("Dime otro número");
+        if (isNaN(b)) {
+            alert("Por favor, ingresa un número válido.");
+            return;
+        }
 
-    let producto = num1 * num2;
-    let division = num1 / num2;
-    let resta = num1 - num2;
+        producto = a*b;
+        division = a/b;
+        resta = a-b;
+        suma = Number(a)+Number(b);
 
-    alert(
-        "Producto: " + producto + "\n" +
-        "División: " + division + "\n" +
-        "Resta: " + resta
-    );
-}
+        alert( "El producto de " + a + " por " + b + " es " + producto );
+        alert( "La división de " + a + " entre " + b + " es " + division );
+        alert( "La resta de " + a + " menos " + b + " es " + resta );
+        alert( "La suma de " + a + " más " + b + " es " + suma );
+    }
 </script>
 </body>
 </html>
